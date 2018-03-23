@@ -1,4 +1,4 @@
-## Set up Spark cluster
+# Spark cluster with metrics 
 
 Sample spark cluster, that uses systemd, ansible, centos7, influxdb, statsd, spark metrics system, spark job server and more.
 
